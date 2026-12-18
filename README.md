@@ -1,4 +1,4 @@
-# Workshop "Response Surface Analyse"
+# Workshop "Response Surface Analyse in R"
 
 In diesem Repository finden Sie ab dem 14.01.2027 die Materialien zum Workshop "Response Surface Analyse in R", der im Rahmen des Weiterbildungsangebots des Leibniz-Instituts für Bildungsverläufe (Bamberg) stattfindet.
 
